@@ -4,16 +4,16 @@ import i18n from '@/locales/i18n'
 import Home from '@/views/Home/index.vue'
 
 export const configRoutes = {
-    path: '/config',
+    path: '/log-lottery/config',
     name: 'Config',
     component: () => import('@/views/Config/index.vue'),
     children: [
         {
             path: '',
-            redirect: '/config/person',
+            redirect: '/log-lottery/config/person',
         },
         {
-            path: '/config/person',
+            path: '/log-lottery/config/person',
             name: 'PersonConfig',
             component: () => import('@/views/Config/Person/PersonConfig.vue'),
             meta: {
@@ -23,10 +23,10 @@ export const configRoutes = {
             children: [
                 {
                     path: '',
-                    redirect: '/config/person/all',
+                    redirect: '/log-lottery/config/person/all',
                 },
                 {
-                    path: '/config/person/all',
+                    path: '/log-lottery/config/person/all',
                     name: 'AllPersonConfig',
                     component: () => import('@/views/Config/Person/PersonAll/index.vue'),
                     meta: {
@@ -35,7 +35,7 @@ export const configRoutes = {
                     },
                 },
                 {
-                    path: '/config/person/already',
+                    path: '/log-lottery/config/person/already',
                     name: 'AlreadyPerson',
                     component: () => import('@/views/Config/Person/PersonAlready.vue'),
                     meta: {
@@ -55,7 +55,7 @@ export const configRoutes = {
             ],
         },
         {
-            path: '/config/prize',
+            path: '/log-lottery/config/prize',
             name: 'PrizeConfig',
             component: () => import('@/views/Config/Prize/PrizeConfig.vue'),
             meta: {
@@ -64,16 +64,16 @@ export const configRoutes = {
             },
         },
         {
-            path: '/config/global',
+            path: '/log-lottery/config/global',
             name: 'GlobalConfig',
-            redirect: '/config/global/all',
+            redirect: '/log-lottery/config/global/all',
             meta: {
                 title: i18n.global.t('sidebar.globalSetting'),
                 icon: 'global',
             },
             children: [
                 {
-                    path: '/config/global/face',
+                    path: '/log-lottery/config/global/face',
                     name: 'FaceConfig',
                     component: () => import('@/views/Config/Global/FaceConfig/index.vue'),
                     meta: {
@@ -82,7 +82,7 @@ export const configRoutes = {
                     },
                 },
                 {
-                    path: '/config/global/image',
+                    path: '/log-lottery/config/global/image',
                     name: 'ImageConfig',
                     component: () => import('@/views/Config/Global/ImageConfig/index.vue'),
                     meta: {
@@ -91,7 +91,7 @@ export const configRoutes = {
                     },
                 },
                 {
-                    path: '/config/global/music',
+                    path: '/log-lottery/config/global/music',
                     name: 'MusicConfig',
                     component: () => import('@/views/Config/Global/MusicConfig/index.vue'),
                     meta: {
@@ -102,7 +102,7 @@ export const configRoutes = {
             ],
         },
         {
-            path: '/config/readme',
+            path: '/log-lottery/config/readme',
             name: 'Readme',
             component: () => import('@/views/Config/Readme/index.vue'),
             meta: {
@@ -116,15 +116,15 @@ const routes = [
     {
         path: '/',
         component: Layout,
-        redirect: '/home',
+        redirect: '/log-lottery/home',
         children: [
             {
-                path: '/home',
+                path: '/log-lottery/home',
                 name: 'Home',
                 component: Home,
             },
             {
-                path: '/demo',
+                path: '/log-lottery/demo',
                 name: 'Demo',
                 component: () => import('@/views/Demo/index.vue'),
             },
