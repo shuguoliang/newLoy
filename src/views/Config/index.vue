@@ -78,21 +78,10 @@ function skip(path: string) {
     </nav>
     <nav>
       <div class="grid grid-flow-col gap-4">
-        <a href="https://github.com/LOG1997/log-lottery" target="_blank" class="cursor-pointer text-inherit">
-          <svg-icon name="github" />
-        </a>
-        <a href="https://twitter.com/TaborSwift" target="_blank" class="cursor-pointer "><svg-icon name="twitter" /></a>
-        <a href="https://www.instagram.com/log.z1997/" target="_blank" class="cursor-pointer ">
-          <svg-icon name="instagram" />
-        </a>
+       
       </div>
     </nav>
-    <aside>
-      <p class="p-0 m-0">
-        蜀ICP备2021028666号
-      </p>
-      <p>Copyright © {{ currentYear }} - All right reserved by <a class="link link-primary" href="https://github.com/LOG1997" target="_blank">log1997</a></p>
-    </aside>
+   
   </footer>
 </template>
 
